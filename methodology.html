@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23d4531f'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='bold'%3EN%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Methodology &mdash; How We Measure Dutch House Prices | Netherlands Housing Data</title>
+  <meta name="description" content="How the house price figures on this site are computed from the official CBS Statistics Netherlands series 83625NED: what the data measures, how comparisons and ranks are derived, and the known limitations.">
+  
+  <link rel="canonical" href="https://nl-housing.dataindp.com/methodology.html">
+  <meta property="og:title" content="Methodology &mdash; How We Measure Dutch House Prices | Netherlands Housing Data">
+  <meta property="og:description" content="How the house price figures on this site are computed from the official CBS Statistics Netherlands series 83625NED: what the data measures, how comparisons and ranks are derived, and the known limitations.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nl-housing.dataindp.com/methodology.html">
+  <meta property="og:site_name" content="Netherlands Housing Data">
+  <meta property="og:image" content="https://nl-housing.dataindp.com/static/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Netherlands Housing Data",
+  "url": "https://nl-housing.dataindp.com",
+  "description": "Average house prices in Dutch municipalities: official CBS data for all 342 municipalities, 1995-2025, with rankings, comparisons and a downloadable dataset.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Netherlands Housing Data",
+    "url": "https://nl-housing.dataindp.com"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="./static/style.css?v=20261226a">
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-RPS0MR3SX5');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a href="./" class="logo">Netherlands Housing Data</a>
+    </div>
+    <nav>
+      <a href="./">Home</a>
+      <a href="./areas.html">All Municipalities</a>
+      <a href="./rankings/most-expensive.html">Most Expensive</a>
+      <a href="./rankings/fastest-rising.html">Fastest Rising</a>
+      <a href="./methodology.html">Methodology</a>
+      <a href="./about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container ad-slot ad-top">
+</div>
+
+<main class="container">
+
+<article>
+<h1>Methodology</h1>
+<p class="page-meta">data sources &middot; computation &middot; limitations</p>
+
+<h2>Data sources</h2>
+<p>Every price figure on this site comes from a single official source: <strong>CBS StatLine table 83625NED</strong>
+(&ldquo;Bestaande koopwoningen; gemiddelde verkoopprijzen, regio&rdquo; &mdash; existing owner-occupied dwellings;
+average sale prices by region), published by Statistics Netherlands (CBS) as open data under the
+CC BY 4.0 licence. The series is compiled from the official registration of property transactions
+maintained by the Kadaster and covers 1995 through 2025.</p>
+<p>Municipality and province names and the 342-region division used on this site follow the
+current CBS division of the Netherlands as distributed through PDOK
+(CBS &ldquo;gebiedsindelingen&rdquo;).</p>
+
+<h2>What the price figure measures</h2>
+<p>The number shown for each region is the <strong>average sale price of existing
+owner-occupied dwellings</strong> &mdash; the mean of nominal transaction prices for homes that
+changed owner, in euros. It is not a market value index (no volume adjustment), not a
+per-m&sup2; figure, not an inflation-adjusted figure, and it does not separate houses from
+apartments. It therefore overstates price growth in markets where larger or more expensive
+homes were over-represented among the year's sales, and understates it in the opposite case.</p>
+
+<h2>How comparisons and ranks are derived</h2>
+<ul>
+  <li><strong>Annual change</strong> compares the average of 2025 with that of .</li>
+  <li><strong>5-year and 10-year change</strong> compare the 2025 average with the averages five and ten years earlier.</li>
+  <li><strong>Change since the start</strong> compares the 2025 average with the first year the
+      series carries a price for that region. Many municipalities reorganised after 1995, so their
+      series begins later and the comparison window is shorter.</li>
+  <li><strong>Vs national / vs province</strong> compare the municipality's 2025 average with the
+      national or provincial average for the same year.</li>
+  <li><strong>Price rank</strong> is the municipality's position among all 342 Dutch
+      municipalities by 2025 average price (1 = most expensive).
+      <strong>Annual-change rank</strong> is the same, for the year-on-year percentage move.</li>
+  <li><strong>CAGR</strong> is the constant annual growth rate that takes the first priced year's average
+      to the latest year's average.</li>
+</ul>
+
+<h2>Why small municipalities can be volatile</h2>
+<p>In a year in which a municipality records only a handful of owner-occupied sales, a single
+unusual transaction (a manor house, a listed property, a quick sale below market) can move the
+annual average by a large percentage. The rankings and the fastest-rising / fastest-falling
+lists on this site therefore occasionally feature very small municipalities. Treat single-year
+moves for small regions with caution; the multi-year figures are more stable.</p>
+
+<h2>Known limitations</h2>
+<ul>
+  <li>Nominal prices: the series is not adjusted for inflation, so part of the growth measured
+      is simply price-level growth.</li>
+  <li>Composition effects: the average depends on the mix of homes sold each year.</li>
+  <li>Boundary changes: when municipalities merge or split, CBS restates the series under the
+      current region code, which is why some series start after 1995.</li>
+  <li>New-build homes: the series covers existing owner-occupied dwellings only; the separate
+      new-build series (83541NED) is not combined here.</li>
+  <li>Annual granularity: within-year price movements are not visible.</li>
+</ul>
+
+<h2>How we keep it current</h2>
+<p>Data is re-fetched from the CBS open data API each time CBS publishes a new release of table
+83625NED (typically once a year). The build date and the coverage year are shown in the footer
+of every page. No manual data entry is involved: every figure is reproducible from the published
+CBS release.</p>
+
+<h2>Privacy and analytics</h2>
+<p>This site uses Google Analytics (GA4) and Google AdSense. See the
+<a href="./privacy.html">privacy policy</a> for details.</p>
+</article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Netherlands Housing Data. Dutch house price data from Statistics Netherlands (CBS) &middot; 2025, published under CC BY 4.0. &middot;
+      <span class="data-as-of">Data as of 2026-12-26</span></p>
+    <nav>
+      <a href="./">Home</a>
+      <a href="./areas.html">All Municipalities</a>
+      <a href="./rankings/most-expensive.html">Most Expensive</a>
+      <a href="./rankings/fastest-rising.html">Fastest Rising</a>
+      <a href="./methodology.html">Methodology</a>
+      <a href="./about.html">About</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+
+    <p class="disclaimer">
+      Price data: <strong>Statistics Netherlands (CBS), table 83625NED</strong> &mdash; average sale price of
+      existing owner-occupied dwellings by municipality, province and country, 1995&ndash;2025.
+      Used under the <a href="https://www.cbs.nl/en-gb/onze-diensten/open-data/statline-cbs-open-data" target="_blank" rel="noopener">CC BY 4.0 licence</a>.
+      Municipality and province boundaries: CBS gebiedsindelingen via PDOK.<br>
+      This site is independent and not endorsed by CBS.<br>
+      Figures are nominal average transaction prices in euros; they are not adjusted for inflation and do not
+      distinguish houses from apartments. Municipalities with few sales in a year can show large swings.
+    </p>
+
+    <p class="footer-attribution">
+      CBS StatLine table 83625NED &mdash; <a href="https://opendata.cbs.nl/statline/#/CBS/en/dataset/83625NED/table" target="_blank" rel="noopener">opendata.cbs.nl/83625NED</a>
+      &middot; Licence: <a href="https://data.overheid.nl/en/dataset/echo-cc-by-40" target="_blank" rel="noopener">CC BY 4.0</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
