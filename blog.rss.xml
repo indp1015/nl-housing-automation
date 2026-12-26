@@ -7,7 +7,7 @@
     <language>en</language>
     <atom:link href="https://nl-housing.dataindp.com/blog.rss.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>2026-12-26</lastBuildDate>
-    <pubDate>Sat, 26 Dec 2026 21:38:13 </pubDate>
+    <pubDate>Sat, 26 Dec 2026 21:43:24 </pubDate>
     <generator>nl-housing-automation build pipeline</generator>
     <copyright>&copy; 2026 Netherlands Housing Data</copyright>
 
@@ -16,7 +16,7 @@
       <title>Introducing the Market Score: The 8-Axis Dutch Housing Market Leaderboard</title>
       <link>https://nl-housing.dataindp.com/blog/introducing-the-market-score.html</link>
       <guid isPermaLink="true">https://nl-housing.dataindp.com/blog/introducing-the-market-score.html</guid>
-      <pubDate></pubDate>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <description><![CDATA[We have launched a weighted midrank percentile composite across 8 CBS axes to rank Dutch housing markets: income-to-price (25), WOZ gap (15), price momentum (30), affordability, benefit recipients per 1k (10), jobs per 1k (10), gas-free homes (10), and median household wealth (5). Read how the score works and why it avoids proxy pitfalls.]]></description>
       <content:encoded><![CDATA[<h2>What we built</h2><p>We computed a Market Score for 342 Dutch municipalities. Each municipality is ranked on each axis by midrank percentile, and the weighted sum is re-normalised for missing axes. A single-value axis (e.g. income data suppressed for the smallest three municipalities) becomes neutral 50 so the ranking stays comparable.</p><h2>The 8 axes and their weights (total 100)</h2><table><tr><th>Axis</th><th>Direction</th><th>Weight</th></tr><tr><td>income_to_price</td><td>Higher is better</td><td>25</td></tr><tr><td>woz_gap_pct</td><td>Lower is better</td><td>15</td></tr><tr><td>yoy_pct (12-month price change)</td><td>Higher is better</td><td>15</td></tr><tr><td>ch5_pct (5-year change)</td><td>Higher is better</td><td>10</td></tr><tr><td>bijstand_per_1k</td><td>Lower is better</td><td>10</td></tr><tr><td>jobs_per_1k</td><td>Higher is better</td><td>10</td></tr><tr><td>pct_gasfree</td><td>Higher is better</td><td>10</td></tr><tr><td>median_wealth_k</td><td>Higher is better</td><td>5</td></tr></table><h2>Why no rent axis</h2><p>We checked every rent table in the CBS open-data catalogue. 70675eng, 83163ENG and 84823ENG publish rent <em>increase rates</em> only; 83162NED covers the 12 provinces and four big cities, not municipalities; and 85950NED bundles rent with service charges, energy and water. Because regulated social-rent pricing depresses city values below small towns, Amsterdam's median renter housing costs sit below Urk's. We deliberately omitted rent from the headline index.</p>]]></content:encoded>
       <author>dataindp Editorial</author>
@@ -26,7 +26,7 @@
       <title>Rents vs prices in the Netherlands: the 70675eng national rent-increase series</title>
       <link>https://nl-housing.dataindp.com/blog/rents-vs-prices-in-the-netherlands.html</link>
       <guid isPermaLink="true">https://nl-housing.dataindp.com/blog/rents-vs-prices-in-the-netherlands.html</guid>
-      <pubDate></pubDate>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <description><![CDATA[We analysed the CBS 70675eng rent-increase dataset (national, 1959-2026) alongside house-price changes. 2026 shows 4.4% rent increase vs roughly +8% house price growth — rents remain the cheaper half of the market.]]></description>
       <content:encoded><![CDATA[<h2>The 70675eng dataset</h2><p>Statistics Netherlands (CBS) publishes 70675eng: Consumer prices; rent increase for dwellings since 1959. This is a national average rent increase, fixed on 1 July each year (provisional in August, final in September). It contains 68 rows through 2026, licensed CC BY 4.0.</p><h2>What the numbers show</h2><p>Rents and prices both rose sharply in 2024 (5.4% rent, +8.4% price change), but rents stay below price growth over the last decade on average: rents +2.7% per year vs house prices +7.7% per year.</p><p>This data is displayed on national-market.html as a comparison table, with a &quot;prices minus rents&quot; spread column.</p><h2>Per-municipality housing costs (85950NED)</h2><p>We also fetch 85950NED: Woonlasten huishoudens for renter households (EigenaarHuurder A025404, Totaal T001139). This reports total housing costs (rent + service charges + energy + water), not a pure rent level. Median values for Amsterdam (2024) sit at €801/month, well above Urk (€558). These figures appear on each municipality page under the Living section with a disclosure that social-rent pricing keeps large-city figures below market levels.</p>]]></content:encoded>
       <author>dataindp Editorial</author>
@@ -36,7 +36,7 @@
       <title>How the fair-value model works for Dutch housing</title>
       <link>https://nl-housing.dataindp.com/blog/how-the-fair-value-model-works-for-dutch-housing.html</link>
       <guid isPermaLink="true">https://nl-housing.dataindp.com/blog/how-the-fair-value-model-works-for-dutch-housing.html</guid>
-      <pubDate></pubDate>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <description><![CDATA[Our fair-value verdict compares each municipality&#39;s average sale price against the level implied by local median household incomes and benefit reliance. Municipalities more than ±15% away from this implied value are labelled Overvalued or Undervalued.]]></description>
       <content:encoded><![CDATA[<h2>The methodology</h2><p>Fair value = the model's implied price given local income levels and benefit recipient rates. Each municipality's price is compared to this implied value, expressed as a percentage gap. The ±15% band separates "Fairly valued" from the Outliers.</p><h2>Why incomes matter</h2><p>A municipality with twice the median income can support a proportionally higher price. We compare observed prices against what the income fundamentals imply, flagging extremes in either direction.</p><h2>Data notes</h2><p>CBS suppresses household income for the smallest three municipalities, so those entries are excluded from the verdict rather than given a neutral score. The ranking pages (most-undervalued, most-overvalued) display the top 20 municipalities in either direction.</p>]]></content:encoded>
       <author>dataindp Editorial</author>
