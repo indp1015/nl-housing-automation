@@ -5,11 +5,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Methodology &mdash; How We Measure Dutch House Prices | Netherlands Housing Data</title>
-  <meta name="description" content="How the house price figures on this site are computed from the official CBS Statistics Netherlands series 83625NED: what the data measures, how comparisons and ranks are derived, and the known limitations.">
+  <meta name="description" content="How the figures on this site are computed from official CBS Statistics Netherlands open data (sale prices 83625NED, regional key figures, WOZ values, monthly price index, household income and wealth): what each metric measures, how comparisons and ranks are derived, and the known limitations.">
   
   <link rel="canonical" href="https://nl-housing.dataindp.com/methodology.html">
   <meta property="og:title" content="Methodology &mdash; How We Measure Dutch House Prices | Netherlands Housing Data">
-  <meta property="og:description" content="How the house price figures on this site are computed from the official CBS Statistics Netherlands series 83625NED: what the data measures, how comparisons and ranks are derived, and the known limitations.">
+  <meta property="og:description" content="How the figures on this site are computed from official CBS Statistics Netherlands open data (sale prices 83625NED, regional key figures, WOZ values, monthly price index, household income and wealth): what each metric measures, how comparisons and ranks are derived, and the known limitations.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nl-housing.dataindp.com/methodology.html">
   <meta property="og:site_name" content="Netherlands Housing Data">
@@ -53,7 +53,9 @@
       <a href="./">Home</a>
       <a href="./areas.html">All Municipalities</a>
       <a href="./rankings/most-expensive.html">Most Expensive</a>
-      <a href="./rankings/fastest-rising.html">Fastest Rising</a>
+      <a href="./national-market.html">National Market</a>
+      <a href="./rankings-woz.html">WOZ Rankings</a>
+      <a href="./rankings-living.html">Living Rankings</a>
       <a href="./methodology.html">Methodology</a>
       <a href="./about.html">About</a>
     </nav>
@@ -78,6 +80,26 @@ maintained by the Kadaster and covers 1995 through 2025.</p>
 <p>Municipality and province names and the 342-region division used on this site follow the
 current CBS division of the Netherlands as distributed through PDOK
 (CBS &ldquo;gebiedsindelingen&rdquo;).</p>
+<p>Besides sale prices, the site enriches every municipality page with further official CBS
+series, all CC BY 4.0:</p>
+<ul>
+  <li><strong>CBS 86165NED &mdash; Kerncijfers wijken en buurten (2025):</strong>
+      population, households, density, dwelling stock, tenure mix (owner-occupied / rented /
+      housing corporation), share of single-family homes, share built in the last ten years,
+      average WOZ value, average gas use, gas-free homes, solar panels, distance to a large
+      supermarket and the CBS urbanity classification (1 = very strongly urban &hellip; 5 = not urban).</li>
+  <li><strong>CBS 70072NED &mdash; Regionale kerncijfers:</strong> annual population, dwelling stock,
+      new construction and average WOZ value per municipality, 2016&ndash;2026.
+      Stock, construction and tenure figures shown for 2025 are the latest year with
+      complete municipal coverage.</li>
+  <li><strong>CBS 86380NED &mdash; household income:</strong> median and average standardised and
+      disposable household income per municipality (2025).</li>
+  <li><strong>CBS 86379NED &mdash; household wealth:</strong> median and average household wealth
+      per municipality (2025).</li>
+  <li><strong>CBS 85773NED &mdash; monthly house price index:</strong> the national price index of
+      existing owner-occupied dwellings, monthly from 1995, used on the
+      <a href="./national-market.html">national market page</a>.</li>
+</ul>
 
 <h2>What the price figure measures</h2>
 <p>The number shown for each region is the <strong>average sale price of existing
@@ -103,6 +125,29 @@ homes were over-represented among the year's sales, and understates it in the op
       to the latest year's average.</li>
 </ul>
 
+<h2>Deeper metrics: WOZ, stock, tenure, living quality, income and wealth</h2>
+<ul>
+  <li><strong>Average WOZ value</strong> is the CBS-published average of the municipal property-tax
+      valuations (WOZ) of dwellings in the municipality, in euros. WOZ values are assessments of
+      the <em>stock</em> of dwellings at a reference date, while sale prices are the average over
+      that year's <em>transactions</em> &mdash; the two measure different things and are not
+      strictly comparable per home.</li>
+  <li><strong>Sale price vs WOZ</strong> compares the municipality's average sale price with its
+      average WOZ value: (sale price &minus; WOZ value) / WOZ value. A wide positive gap indicates
+      market prices that had risen faster than the assessments in force; it also reflects
+      composition, since only homes that sold are in the price average. Municipalities with very
+      few sales can show extreme gaps.</li>
+  <li><strong>Tenure, stock and living-quality shares</strong> (owner-occupied, rented, housing
+      corporation, single-family, built in the last ten years, gas-free, solar panels) are
+      percentages of the municipal dwelling stock from CBS 86165NED.</li>
+  <li><strong>Median income and wealth</strong> are household-level medians: standardised
+      disposable income per income year, and net wealth (savings, investments and property minus
+      mortgages) per wealth year. Change figures compare the latest year with the previous one.</li>
+  <li>The deep rankings (WOZ highest/lowest, price-vs-WOZ gap, newest stock, gas-free, solar,
+      social housing, income, wealth) list the top 50 municipalities for each metric, computed
+      exactly as the values on the municipality pages &mdash; no adjustments, no weighting.</li>
+</ul>
+
 <h2>Why small municipalities can be volatile</h2>
 <p>In a year in which a municipality records only a handful of owner-occupied sales, a single
 unusual transaction (a manor house, a listed property, a quick sale below market) can move the
@@ -120,13 +165,22 @@ moves for small regions with caution; the multi-year figures are more stable.</p
   <li>New-build homes: the series covers existing owner-occupied dwellings only; the separate
       new-build series (83541NED) is not combined here.</li>
   <li>Annual granularity: within-year price movements are not visible.</li>
+  <li>Suppressed income and wealth figures: CBS does not publish income or wealth figures for
+      municipalities with very few households (currently Schiermonnikoog, Vlieland and
+      Rozendaal, out of 342). On those pages the income and wealth sections
+      read &ldquo;N/A&rdquo;, and they are excluded from the income and wealth rankings.</li>
+  <li>Different reference dates: sale prices refer to calendar-year transactions, WOZ values and
+      stock/tenure shares to a reference date in the statistics year, and income/wealth to the
+      latest published year. Figures on one page may therefore differ by a year in coverage.</li>
 </ul>
 
 <h2>How we keep it current</h2>
-<p>Data is re-fetched from the CBS open data API each time CBS publishes a new release of table
-83625NED (typically once a year). The build date and the coverage year are shown in the footer
+<p>Data is re-fetched from the CBS open data API on each build: the annual sale-price series
+(83625NED, typically refreshed once a year), the regional key figures (70072NED and 86165NED),
+the income and wealth series (86380NED and 86379NED, once a year) and the monthly price index
+(85773NED, refreshed every month). The build date and the coverage years are shown in the footer
 of every page. No manual data entry is involved: every figure is reproducible from the published
-CBS release.</p>
+CBS releases.</p>
 
 <h2>Privacy and analytics</h2>
 <p>This site uses Google Analytics (GA4) and Google AdSense. See the
@@ -143,7 +197,9 @@ CBS release.</p>
       <a href="./">Home</a>
       <a href="./areas.html">All Municipalities</a>
       <a href="./rankings/most-expensive.html">Most Expensive</a>
-      <a href="./rankings/fastest-rising.html">Fastest Rising</a>
+      <a href="./national-market.html">National Market</a>
+      <a href="./rankings-woz.html">WOZ Rankings</a>
+      <a href="./rankings-living.html">Living Rankings</a>
       <a href="./methodology.html">Methodology</a>
       <a href="./about.html">About</a>
       <a href="./contact.html">Contact</a>
@@ -152,7 +208,10 @@ CBS release.</p>
     <p class="disclaimer">
       Price data: <strong>Statistics Netherlands (CBS), table 83625NED</strong> &mdash; average sale price of
       existing owner-occupied dwellings by municipality, province and country, 1995&ndash;2025.
-      Used under the <a href="https://www.cbs.nl/en-gb/onze-diensten/open-data/statline-cbs-open-data" target="_blank" rel="noopener">CC BY 4.0 licence</a>.
+      Municipal key figures (population, dwelling stock, WOZ value, tenure, solar and gas): CBS
+      tables 86165NED (2025) and 70072NED (2016&ndash;2026). Household income: CBS 86380NED;
+      household wealth: CBS 86379NED. National monthly price index: CBS 85773NED.
+      All CBS data used under the <a href="https://www.cbs.nl/en-gb/onze-diensten/open-data/statline-cbs-open-data" target="_blank" rel="noopener">CC BY 4.0 licence</a>.
       Municipality and province boundaries: CBS gebiedsindelingen via PDOK.<br>
       This site is independent and not endorsed by CBS.<br>
       Figures are nominal average transaction prices in euros; they are not adjusted for inflation and do not
