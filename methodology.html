@@ -54,6 +54,7 @@
       <a href="./areas.html">All Municipalities</a>
       <a href="./rankings/most-expensive.html">Most Expensive</a>
       <a href="./rankings/most-undervalued.html">Fair Value</a>
+      <a href="./rankings/best-market-score.html">Market Score</a>
       <a href="./national-market.html">National Market</a>
       <a href="./rankings-woz.html">WOZ Rankings</a>
       <a href="./rankings-living.html">Living Rankings</a>
@@ -188,6 +189,31 @@ under the CC BY 4.0 licence. The fair value gap is a statistical model of munici
 &mdash; not a valuation of any individual property, and not investment advice.</p>
 
 
+<h2>The Market Score</h2>
+<p>Price tells you what a municipality costs; the <strong>Market Score</strong> rates how
+attractive its housing market looks overall. Each municipality's metrics are converted to
+percentiles across all 342 municipalities, then combined into one
+0&ndash;100 score using these eight axes:</p>
+<table class="data-table">
+  <thead><tr><th>Axis</th><th>Weight</th><th>Direction</th><th>Source</th></tr></thead>
+  <tbody>
+  <tr><td>Income-to-price (affordability)</td><td>25</td><td>higher is better</td><td>CBS 86380NED + 83625NED</td></tr>
+  <tr><td>WOZ gap (price vs assessed value)</td><td>15</td><td>lower is better</td><td>CBS 83625NED + average WOZ value</td></tr>
+  <tr><td>12-month price growth</td><td>15</td><td>higher is better</td><td>CBS 83625NED</td></tr>
+  <tr><td>5-year price growth</td><td>10</td><td>higher is better</td><td>CBS 83625NED</td></tr>
+  <tr><td>Benefit recipients per 1,000 residents</td><td>10</td><td>lower is better</td><td>CBS 86165NED</td></tr>
+  <tr><td>Local jobs per 1,000 residents</td><td>10</td><td>higher is better</td><td>CBS regional key figures</td></tr>
+  <tr><td>Gas-free homes</td><td>10</td><td>higher is better</td><td>CBS regional key figures</td></tr>
+  <tr><td>Median household wealth</td><td>5</td><td>higher is better</td><td>CBS wealth statistics</td></tr>
+  </tbody>
+</table>
+<p>Percentiles use the midrank method, so tied municipalities share the average rank. When a
+municipality lacks a metric (CBS suppresses household income for the smallest three), that axis
+is dropped and the remaining weights are re-normalized so scores stay comparable; a municipality
+with no data at all scores a neutral 50. Rent is not part of the score: the Netherlands has no
+CBS table of median private rents per municipality, so the usual rental-yield axis cannot be
+computed.</p>
+
 <h2>Why small municipalities can be volatile</h2>
 <p>In a year in which a municipality records only a handful of owner-occupied sales, a single
 unusual transaction (a manor house, a listed property, a quick sale below market) can move the
@@ -238,6 +264,7 @@ CBS releases.</p>
       <a href="./areas.html">All Municipalities</a>
       <a href="./rankings/most-expensive.html">Most Expensive</a>
       <a href="./rankings/most-undervalued.html">Fair Value</a>
+      <a href="./rankings/best-market-score.html">Market Score</a>
       <a href="./national-market.html">National Market</a>
       <a href="./rankings-woz.html">WOZ Rankings</a>
       <a href="./rankings-living.html">Living Rankings</a>

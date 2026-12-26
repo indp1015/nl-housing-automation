@@ -704,6 +704,8 @@
 
   <url><loc>https://nl-housing.dataindp.com/rankings-woz.html</loc><changefreq>weekly</changefreq></url>
 
+  <url><loc>https://nl-housing.dataindp.com/rankings/best-market-score.html</loc><changefreq>weekly</changefreq></url>
+
   <url><loc>https://nl-housing.dataindp.com/rankings/fastest-falling.html</loc><changefreq>weekly</changefreq></url>
 
   <url><loc>https://nl-housing.dataindp.com/rankings/fastest-rising.html</loc><changefreq>weekly</changefreq></url>
