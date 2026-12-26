@@ -712,6 +712,10 @@
 
   <url><loc>https://nl-housing.dataindp.com/rankings/most-expensive.html</loc><changefreq>weekly</changefreq></url>
 
+  <url><loc>https://nl-housing.dataindp.com/rankings/most-overvalued.html</loc><changefreq>weekly</changefreq></url>
+
+  <url><loc>https://nl-housing.dataindp.com/rankings/most-undervalued.html</loc><changefreq>weekly</changefreq></url>
+
   <url><loc>https://nl-housing.dataindp.com/terms.html</loc><changefreq>weekly</changefreq></url>
 
 </urlset>

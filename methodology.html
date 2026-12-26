@@ -53,6 +53,7 @@
       <a href="./">Home</a>
       <a href="./areas.html">All Municipalities</a>
       <a href="./rankings/most-expensive.html">Most Expensive</a>
+      <a href="./rankings/most-undervalued.html">Fair Value</a>
       <a href="./national-market.html">National Market</a>
       <a href="./rankings-woz.html">WOZ Rankings</a>
       <a href="./rankings-living.html">Living Rankings</a>
@@ -157,6 +158,36 @@ homes were over-represented among the year's sales, and understates it in the op
       exactly as the values on the municipality pages &mdash; no adjustments, no weighting.</li>
 </ul>
 
+
+<h2>The fair-value model</h2>
+<p>A price alone tells you what a home costs, not whether it is worth it. So alongside the
+official series we estimate what each municipality <em>should</em> cost given its fundamentals,
+and report the gap. The model is one cross-sectional regression across 339
+Dutch municipalities (CBS suppresses household income for the smallest three, which are shown
+as N/A):</p>
+<p><code>log(price) = b0 + b1&middot;log(median household income) + b2&middot;benefit-recipient rate</code></p>
+<p>Fitted coefficients (2026-12-26):</p>
+<ul>
+  <li><strong>b0 (intercept)</strong> = -8.90</li>
+  <li><strong>b1 (income elasticity)</strong> = 2.075
+      &mdash; a 10% rise in local median household income maps to roughly a
+      20.7% rise in prices</li>
+  <li><strong>b2 (benefit reliance)</strong> = 0.0011
+      per additional benefit recipient per 1,000 residents &mdash; once income is controlled
+      for, the effect is close to zero in the current data</li>
+</ul>
+<p>The model explains <strong>R&sup2; = 0.569</strong> of the variation
+in log prices across municipalities. Each municipality's residual &mdash; the percentage by which
+actual prices sit above or below model value &mdash; is its <strong>fair value gap</strong>. We
+call a municipality <strong>overvalued</strong> when the gap exceeds +15%, <strong>undervalued</strong>
+below &minus;15%, and <strong>fairly valued</strong> within &plusmn;15% of model value.</p>
+<p><strong>Inputs and licensing:</strong> prices from CBS 83625NED; median standardised household
+income from CBS 86380NED; benefit recipients (unemployment, disability and social assistance
+benefits) per 1,000 residents from CBS 86165NED. All are Statistics Netherlands open data, used
+under the CC BY 4.0 licence. The fair value gap is a statistical model of municipal averages
+&mdash; not a valuation of any individual property, and not investment advice.</p>
+
+
 <h2>Why small municipalities can be volatile</h2>
 <p>In a year in which a municipality records only a handful of owner-occupied sales, a single
 unusual transaction (a manor house, a listed property, a quick sale below market) can move the
@@ -206,6 +237,7 @@ CBS releases.</p>
       <a href="./">Home</a>
       <a href="./areas.html">All Municipalities</a>
       <a href="./rankings/most-expensive.html">Most Expensive</a>
+      <a href="./rankings/most-undervalued.html">Fair Value</a>
       <a href="./national-market.html">National Market</a>
       <a href="./rankings-woz.html">WOZ Rankings</a>
       <a href="./rankings-living.html">Living Rankings</a>
