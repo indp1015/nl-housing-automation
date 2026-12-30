@@ -1863,3 +1863,12 @@ main li a:hover {
   background: rgba(255, 255, 255, .25);
   text-decoration: none;
 }
+
+.subscribe-note {
+  border-left: 4px solid #1a3d5c;
+  background: #f0f6fb;
+  padding: 10px 14px;
+  border-radius: 0 6px 6px 0;
+  margin: 18px 0;
+  font-size: 0.95rem;
+}
